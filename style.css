@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+:root{
+    /*Backgroun color */
+    --bg-promery-color: rgb(46, 32, 32);
+    /* text-color*/
+    --text-color:white;
+
+    /*spacing variable*/
+    --space-xs: 4px;
+    --space-sm: 8px;
+     --space-sd: 16px;
+      --space-lg: 24px;
+       --space-xl: 32px;
+        --space-2xl: 40px;
+
+
+        /* Border color */
+        --border-primery-color:#333333;
+
+        /* Boeder-radiace-color*/
+        --border-radius-xs: 4px;
+        --border-radius-2: 8px;
+        --border-radius-3: 12px;
+        --border-radius-4: 16px;
+        --border-radius-5: 20px;
+        --border-radius-6: 24px;
+
+}
+html{
+    background-color:var(--bg-promery-color);
+    color: var(--text-color);
+}
+
+main,section{
+    width: 100%;
+    height: 100%;
+     
+
+}
+
+section{
+   
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2xl);
+    background-color: rgba(85, 85, 88, 0.187);
+    gap: 10px;
+}
+
+section .infos{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.info{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    padding: var(--space-sm) var(--space-sd);
+    border: 1px solid white;
+    border-radius: var(--border-radius-2);
+}
+
+.bord {
+    display: grid;
+    /* आपण JS मधून gridTemplateColumns सेट करत आहोत */
+    background-color: #222;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh; /* उंची असणे गरजेचे आहे */
+}
+
+.box {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    color: white;
+    font-size: 12px;
+    box-sizing: border-box; /* बॉर्डरमुळे साईज वाढू नये म्हणून */
+}
+
+.food {
+    background-color: #ff4d4d; /* लाल रंग */
+    border-radius: 50%; /* गोल अन्न */
+    box-shadow: 0 0 10px #ff4d4d;
+    transform: scale(0.8);
+}
+
+.fill {
+    background-color: #4CAF50; /* सापाचा रंग - हिरवा */
+    border-radius: 4px;
+}
